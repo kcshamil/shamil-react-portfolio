@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
+import project3 from "../assets/project3.png";
 import { FaGithub } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
 import { gsap } from "gsap";
@@ -29,6 +30,17 @@ const projects = [
     repo: "https://github.com/kcshamil/ImageGallery.git",
     live: "https://image-gallery-sigma-ochre.vercel.app/",
   },
+{
+  image: project3,
+  num: "03",
+  title: "VitalHonquer",
+  tag: "Full Stack · MERN · Live Client Project",
+  description: "A live, performance-focused nutrition and meal plan platform built for a client. Offers science-backed plans for muscle gain, fat loss, and extreme fitness goals, with fresh menus prepared daily. Built end to end with the MERN stack, featuring a responsive UI, REST API, and MongoDB database.",
+  tech: ["React", "Node.js", "Express", "MongoDB"],
+  repo: "https://github.com/kcshamil/VitalHonquer-frontend", 
+  live: "https://www.vitalhonquer.in",
+},
+
 ];
 
 function Projects() {
