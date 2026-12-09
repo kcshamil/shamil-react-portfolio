@@ -2,6 +2,8 @@ import React, { useEffect, useRef } from "react";
 import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
 import project3 from "../assets/project3.png";
+import project4 from "../assets/project4.png";
+import project5 from "../assets/project5.png";
 import { FaGithub } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
 import { gsap } from "gsap";
@@ -40,7 +42,26 @@ const projects = [
   repo: "https://github.com/kcshamil/VitalHonquer-frontend", 
   live: "https://www.vitalhonquer.in",
 },
-
+{
+  image: project4,
+  num: "04",
+  title: "Volonté",
+  tag: "Full Stack · MERN · E-Commerce",
+  description: "A live e-commerce website for selling perfumes, with four categories: Men, Women, Unisex and Car perfumes. Built with a React frontend, Node.js backend and MongoDB database, featuring a responsive UI with light and dark themes.",
+  tech: ["React", "Node.js", "Express", "MongoDB"],
+  repo: "https://github.com/kcshamil/Volente-frontend",
+  live: "https://volente-store.vercel.app",
+},
+{
+  image: project5,
+  num: "05",
+  title: "rBuilder",
+  tag: "Full Stack · MERN",
+  description: "A resume builder website that guides users through a six-step form: personal details, contact details, education, work experience, skills and certificates, and a final review. Once submitted, users can preview and download their resume.",
+  tech: ["React", "Node.js", "Express"],
+  repo: "https://github.com/kcshamil/resume-builder",
+  live: "https://resume-builder-eight-sooty.vercel.app",
+},
 ];
 
 function Projects() {
