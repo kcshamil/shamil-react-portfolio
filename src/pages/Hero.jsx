@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import profile from "../assets/profile.png";
-import SHAMIL_K_C from "../assets/SHAMIL_K_C_CV.pdf";
+import SHAMIL_K_C from "../assets/Shamil_K_C_CV.pdf";
 import { FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import { gsap } from "gsap";
